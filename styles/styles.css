@@ -14,6 +14,28 @@ header {
     font-weight: 500;
 }
 
+.dropdown {
+    position:relative;
+}
+
+.dropdown:hover .dropbtn {
+    color: #F2FF00;
+}
+
+.dropdown-content {
+    display:none;
+    position:absolute;
+    background-color:white;
+}
+
+.dropdown:hover .dropdown-content {
+    display:block;
+}
+
+.dropdown-content a {
+    display:block;
+}
+
 a:hover {
     color: #F2FF00;
 }
